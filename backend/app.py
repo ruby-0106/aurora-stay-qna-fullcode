@@ -113,7 +113,7 @@ def answer_with_relevant_chunks():
     {
         "query": "What is the cancellation policy?",
         "k": 3,
-        "model_name": "gpt-4o-mini",
+        "model_name": "gemini-3.5-flash-lite",
         "temperature": 0.0,
         "top_p": 1.0,
         "max_tokens": 512
@@ -171,7 +171,7 @@ def answer():
     {
         "query": "What is the cancellation policy?",
         "k": 3,
-        "model_name": "gpt-4o-mini",
+        "model_name": "gemini-3.5-flash-lite",
         "temperature": 0.0,
         "top_p": 1.0,
         "max_tokens": 512
