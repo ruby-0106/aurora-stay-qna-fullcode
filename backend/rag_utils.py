@@ -16,8 +16,8 @@ def retrieve(query: str, k: int = 2,vectorstore=None) -> list[str]:
 def generate(query, retrieved_chunks,model) -> str:
 
     prompt = f"""
-    You are an AI assistant answering questions about medical insurance policies.
-
+    You are an AI assistant answering questions about about AuroraStay hotel policies.
+   
     User Query:
     {query}
 
@@ -33,8 +33,10 @@ def generate(query, retrieved_chunks,model) -> str:
     6. Do not include unrelated information from the retrieved policy information.
     7. Answer the user's specific question directly and ensure the response addresses what was asked.
     8. Keep the answer concise, clear, and easy to understand.
-    9. Do not invent benefits, exclusions, limits, waiting periods, conditions, or coverage details.
-    10. If the information is insufficient, say:
+    9. Do not invent fees, charges, room details, deadlines, conditions, or policy details.
+    10. If the retrieved information answers the question fully or partly, give that answer.
+        If only part of the question is covered, answer that part and state which part is not covered.
+        Only if nothing relevant is found, say:
         "The available policy documents do not contain enough information to answer this question."
         If the retrieved information conflicts, clearly mention the conflict.
 
@@ -47,7 +49,7 @@ def generate(query, retrieved_chunks,model) -> str:
 def rag(
     query: str,
     k: int = 2,
-    model_name: str = "gpt-4o-mini",
+    model_name: str = "gemini-3.5-flash-lite",
     temperature: float = 0.0,
     top_p: float = 1.0,
     max_tokens: int = 512,
