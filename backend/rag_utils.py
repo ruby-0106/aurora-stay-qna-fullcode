@@ -17,7 +17,6 @@ def generate(query, retrieved_chunks,model) -> str:
 
     prompt = f"""
     You are an AI assistant answering questions about about AuroraStay hotel policies.
-   
     User Query:
     {query}
 
