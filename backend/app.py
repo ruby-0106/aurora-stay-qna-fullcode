@@ -129,7 +129,7 @@ def answer_with_relevant_chunks():
     # Extract parameters
     query = data["query"]
     k = data.get("k", 2)
-    model_name = data.get("model_name", "gemini-3.5-flash-lite-mini")
+    model_name = data.get("model_name", "gemini-3.5-flash-lite")
     temperature = data.get("temperature", 0.0)
     top_p = data.get("top_p", 1.0)
     max_tokens = data.get("max_tokens", 512)
@@ -186,7 +186,7 @@ def answer():
     # Extract parameters
     query = data["query"]
     k = data.get("k", 2)
-    model_name = data.get("model_name", "gemini-3.5-flash-lite-mini")
+    model_name = data.get("model_name", "gemini-3.5-flash-lite")
     temperature = data.get("temperature", 0.0)
     top_p = data.get("top_p", 1.0)
     max_tokens = data.get("max_tokens", 512)
